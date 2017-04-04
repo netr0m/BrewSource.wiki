@@ -28,4 +28,9 @@ sudo crontab -e
 ``
 sudo apt-get install python-mysqldb
 ``
-
+- In the file _thermometer.py_, fill in connection info for your own database in the following line:
+<br>``
+db = MySQLdb.connect("host","username","password","database")
+`` 
+- Using the command line, navigate to the directory containing your local clone (folder)
+- **Finally, type python thermometer.py**
