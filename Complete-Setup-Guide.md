@@ -13,10 +13,9 @@ npm install
 - **Finally, run sails lift in the command line**
 
 ### For Python // Backend
-- You will also need [Python 3.x.x](https://www.python.org/downloads/) for the Raspberry Pi in order to get the temperature-monitoring going.
+- You will need [Python 3.x.x](https://www.python.org/downloads/) for the Raspberry Pi in order to get the temperature-monitoring going.
 - You will also need the [DS18B20 Waterproof Digital Temperature Sensor](https://www.adafruit.com/product/381) to read temperatures
 - **The launcher.sh script is used to run the python script on reboot**
-
 - _In order to get this working, you'll need to run:_
 <br>``
 sudo crontab -e
